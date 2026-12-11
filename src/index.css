@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════
+   DESIGN SYSTEM — Karishma Footwear ERP
+   Reference: Linear / Stripe / Vercel (minimal, calm, sharp)
+   ═══════════════════════════════════════════════════════════ */
+
+@theme {
+  /* ─── Color: Primary (business blue) ─── */
+  --color-primary-50:  #EFF6FF;
+  --color-primary-100: #DBEAFE;
+  --color-primary-200: #BFDBFE;
+  --color-primary-300: #93C5FD;
+  --color-primary-400: #5593EA;
+  --color-primary-500: #3474D4;
+  --color-primary-600: #245DB5;
+  --color-primary-700: #1E4D96;
+  --color-primary-800: #1D4179;
+  --color-primary-900: #1B365F;
+
+  /* ─── Color: Neutral (cool slate) ─── */
+  --color-gray-25:  #FBFCFE;
+  --color-gray-50:  #F5F7FA;
+  --color-gray-100: #EEF2F6;
+  --color-gray-200: #E1E7EF;
+  --color-gray-300: #CDD6E1;
+  --color-gray-400: #91A0B4;
+  --color-gray-500: #64748B;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1E2B3D;
+  --color-gray-900: #142033;
+  --color-gray-950: #0B1423;
+
+  /* Keep existing page utilities on the same semantic color system. */
+  --color-slate-50: var(--color-gray-50);
+  --color-slate-100: var(--color-gray-100);
+  --color-slate-200: var(--color-gray-200);
+  --color-slate-300: var(--color-gray-300);
+  --color-slate-400: var(--color-gray-400);
+  --color-slate-500: var(--color-gray-500);
+  --color-slate-600: var(--color-gray-600);
+  --color-slate-700: var(--color-gray-700);
+  --color-slate-800: var(--color-gray-800);
+  --color-slate-900: var(--color-gray-900);
+  --color-slate-950: var(--color-gray-950);
+
+  --color-indigo-50: var(--color-primary-50);
+  --color-indigo-100: var(--color-primary-100);
+  --color-indigo-200: var(--color-primary-200);
+  --color-indigo-300: var(--color-primary-300);
+  --color-indigo-400: var(--color-primary-400);
+  --color-indigo-500: var(--color-primary-500);
+  --color-indigo-600: var(--color-primary-600);
+  --color-indigo-700: var(--color-primary-700);
+  --color-indigo-800: var(--color-primary-800);
+  --color-indigo-900: var(--color-primary-900);
+  --color-indigo-950: var(--color-primary-900);
+
+  --color-blue-50: var(--color-primary-50);
+  --color-blue-100: var(--color-primary-100);
+  --color-blue-200: var(--color-primary-200);
+  --color-blue-300: var(--color-primary-300);
+  --color-blue-400: var(--color-primary-400);
+  --color-blue-500: var(--color-primary-500);
+  --color-blue-600: var(--color-primary-600);
+  --color-blue-700: var(--color-primary-700);
+  --color-blue-800: var(--color-primary-800);
+  --color-blue-900: var(--color-primary-900);
+  --color-blue-950: var(--color-primary-900);
+
+  --color-purple-50: var(--color-primary-50);
+  --color-purple-100: var(--color-primary-100);
+  --color-purple-200: var(--color-primary-200);
+  --color-purple-300: var(--color-primary-300);
+  --color-purple-400: var(--color-primary-400);
+  --color-purple-500: var(--color-primary-500);
+  --color-purple-600: var(--color-primary-600);
+  --color-purple-700: var(--color-primary-700);
+  --color-purple-800: var(--color-primary-800);
+  --color-purple-900: var(--color-primary-900);
+  --color-purple-950: var(--color-primary-900);
+
+  /* ─── Color: Semantic ─── */
+  --color-success-50:  #ECFDF5;
+  --color-success-100: #D1FAE5;
+  --color-success-500: #10B981;
+  --color-success-600: #059669;
+  --color-success-700: #047857;
+
+  --color-warning-50:  #FFFBEB;
+  --color-warning-100: #FEF3C7;
+  --color-warning-500: #F59E0B;
+  --color-warning-600: #D97706;
+  --color-warning-700: #B45309;
+
+  --color-error-50:  #FEF2F2;
+  --color-error-100: #FEE2E2;
+  --color-error-500: #EF4444;
+  --color-error-600: #DC2626;
+  --color-error-700: #B91C1C;
+
+  /* ─── Typography ─── */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.875rem;   /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg:   1.25rem;    /* 20px */
+  --text-xl:   1.5rem;     /* 24px */
+  --text-2xl:  2rem;       /* 32px */
+  --text-4xl:  3rem;       /* 48px */
+
+  --leading-xs:   1rem;    /* 16px */
+  --leading-sm:   1.25rem; /* 20px */
+  --leading-base: 1.5rem;  /* 24px */
+  --leading-lg:   1.75rem; /* 28px */
+  --leading-xl:   2rem;    /* 32px */
+
+  /* ─── Spacing (4px base grid) ─── */
+  --spacing-0:   0px;
+  --spacing-0.5: 2px;
+  --spacing-1:   4px;
+  --spacing-1.5: 6px;
+  --spacing-2:   8px;
+  --spacing-2.5: 10px;
+  --spacing-3:   12px;
+  --spacing-3.5: 14px;
+  --spacing-4:   16px;
+  --spacing-5:   20px;
+  --spacing-6:   24px;
+  --spacing-7:   28px;
+  --spacing-8:   32px;
+  --spacing-9:   36px;
+  --spacing-10:  40px;
+  --spacing-12:  48px;
+  --spacing-14:  56px;
+  --spacing-16:  64px;
+  --spacing-20:  80px;
+  --spacing-24:  96px;
+
+  /* ─── Border Radius ─── */
+  --radius-sm:  4px;
+  --radius:     8px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+
+  /* ─── Shadows (subtle, lifted) ─── */
+  --shadow-xs:  0 1px 2px 0 rgba(20, 32, 51, 0.04);
+  --shadow-sm:  0 1px 3px 0 rgba(20, 32, 51, 0.06), 0 1px 2px -1px rgba(20, 32, 51, 0.05);
+  --shadow-md:  0 4px 8px -2px rgba(20, 32, 51, 0.08), 0 2px 4px -2px rgba(20, 32, 51, 0.04);
+  --shadow-lg:  0 12px 24px -8px rgba(20, 32, 51, 0.14), 0 4px 8px -4px rgba(20, 32, 51, 0.06);
+  --shadow-xl:  0 20px 32px -12px rgba(20, 32, 51, 0.18), 0 8px 12px -6px rgba(20, 32, 51, 0.06);
+
+  /* ─── Transitions ─── */
+  --transition-fast:   100ms;
+  --transition-normal: 150ms;
+  --transition-slow:   200ms;
+}
+
+
+/* ═══════════════════════════════════════════
+   BASE LAYER — Global defaults
+   ═══════════════════════════════════════════ */
+@layer base {
+  :root {
+    --color-bg-canvas:  var(--color-gray-50);
+    --color-bg-surface: #FFFFFF;
+    --color-border:     var(--color-gray-200);
+    --color-text:       var(--color-gray-900);
+    --color-text-secondary: var(--color-gray-500);
+    --color-text-tertiary:  var(--color-gray-400);
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    line-height: 1.5;
+    color: var(--color-text);
+    background-color: var(--color-bg-canvas);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    color: var(--color-gray-900);
+    background: var(--color-primary-100);
+  }
+
+  /* Focus ring — consistent across all interactive elements */
+  *:focus-visible {
+    outline: 2px solid var(--color-primary-500);
+    outline-offset: 2px;
+    border-radius: var(--radius);
+  }
+
+  /* Tabular numbers for financial data */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ═══════════════════════════════════════════
+   UTILITIES
+   ═══════════════════════════════════════════ */
+@utility container-page {
+  max-width: 80rem; /* 1280px = max-w-7xl */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@utility surface {
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-xs);
+}
+
+@utility surface-hover {
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-xs);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+  &:hover {
+    border-color: var(--color-gray-300);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+
+/* ═══════════════════════════════════════════
+   PRINT — Preserves barcode / invoice printing
+   ═══════════════════════════════════════════ */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #printable-label,
+  #printable-label * {
+    visibility: visible;
+  }
+  #printable-label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  #printable-tax-invoice,
+  #printable-tax-invoice * {
+    visibility: visible;
+  }
+  #printable-tax-invoice {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 15mm;
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+    color: black !important;
+  }
+}
